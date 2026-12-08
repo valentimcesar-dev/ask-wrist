@@ -1,0 +1,15 @@
+{
+  "name": "claude-garmin-server",
+  "version": "0.1.0",
+  "description": "Relay between a Garmin Connect IQ watch app and the Claude API",
+  "type": "module",
+  "main": "app.cjs",
+  "scripts": {
+    "start": "node app.cjs",
+    "test": "node --test test/*.test.js"
+  },
+  "engines": { "node": ">=18" },
+  "dependencies": {
+    "@anthropic-ai/sdk": "^1.18.0"
+  }
+}
